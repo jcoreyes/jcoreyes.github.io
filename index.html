@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="John D. Co-Reyes is a Member of Technical Staff at Reflection AI researching recursive self-improvement, automated AI research, and reinforcement learning.">
+  <meta name="description" content="John D. Co-Reyes studies reinforcement learning and reasoning in frontier language models at Reflection AI. His interests include using AI to accelerate scientific discovery.">
   <meta name="theme-color" content="#ffffff">
   <title>John D. Co-Reyes</title>
   <link rel="icon" type="image/png" href="images/seal_icon.png">
@@ -33,8 +33,8 @@
       </div>
       <img class="portrait" src="images/profile.jpg" alt="John D. Co-Reyes" width="759" height="979">
       <div class="bio">
-        <p>I study recursive self-improvement in frontier language models and how AI systems can automate research. At Reflection, I build synthetic training data and reinforcement learning environments for coding and software engineering.</p>
-        <p>I was a Research Scientist at <a href="https://deepmind.google/">Google DeepMind</a> from 2021 to 2026. I worked on reinforcement learning with verifiable rewards for coding and reasoning, and on the thinking team for <a href="https://blog.google/products-and-platforms/products/gemini/gemini-3/">Gemini 3</a>. I earned my PhD at <a href="https://bair.berkeley.edu/">UC Berkeley</a>, advised by <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
+        <p>I study reinforcement learning and how frontier language models learn to code and reason. I’m interested in how AI can accelerate scientific discovery. At Reflection, I build synthetic training data and reinforcement learning environments for software engineering.</p>
+        <p>From 2021 to 2026, I was a Research Scientist at <a href="#deepmind-work">Google DeepMind</a>. I led AutoRL research on discovering new learning algorithms, helped build the Waymax driving simulator, and worked on Gemini Thinking. I earned my PhD at <a href="https://bair.berkeley.edu/">UC Berkeley</a>, advised by <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
         <nav class="profiles" aria-label="Professional profiles">
           <a href="https://scholar.google.com/citations?user=xBH73TYAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://github.com/jcoreyes">GitHub</a>
@@ -49,11 +49,25 @@
         <a href="publications.html">All publications</a>
       </div>
       <article class="paper">
+        <h3><a href="https://openreview.net/forum?id=0XXpJ4OtjW">Evolving Reinforcement Learning Algorithms</a></h3>
+        <p class="meta">ICLR 2021 · Oral</p>
+        <p class="authors"><strong>John D. Co-Reyes</strong>, Yingjie Miao, Daiyi Peng, et al.</p>
+        <p>We used evolutionary search to discover loss functions for reinforcement learning. The search recovered a familiar update rule and found alternatives that worked in new environments.</p>
+        <div class="resources"><a href="https://arxiv.org/abs/2101.03958">arXiv</a> <a href="https://sites.google.com/view/evolvingrl">Project</a> <a href="https://github.com/google/brain_autorl/tree/main/evolving_rl">Code</a> <a href="data/Evolving%20RL%20Poster%20ICLR.pdf">Poster</a> <a href="publications.html#paper-2101.03958">Full citation</a></div>
+      </article>
+      <article class="paper">
         <h3><a href="https://openreview.net/forum?id=CjwERcAU7w">Training Language Models to Self-Correct via Reinforcement Learning</a></h3>
         <p class="meta">ICLR 2025 · SCoRe</p>
         <p class="authors">Aviral Kumar, Vincent Zhuang, Rishabh Agarwal, Yi Su, <strong>JD Co-Reyes</strong>, et al.</p>
         <p>SCoRe trains a language model to revisit an answer and correct its own mistakes over multiple turns.</p>
         <div class="resources"><a href="https://arxiv.org/abs/2409.12917">arXiv</a> <a href="publications.html#paper-2409.12917">Full citation</a></div>
+      </article>
+      <article class="paper">
+        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/1838feeb71c4b4ea524d0df2f7074245-Abstract.html">Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research</a></h3>
+        <p class="meta">NeurIPS 2023 · Datasets and Benchmarks</p>
+        <p class="authors">Cole Gulino, Justin Fu, Wenjie Luo, et al.</p>
+        <p>Waymax turns recorded traffic scenarios into simulations where researchers can train driving agents and study how they interact.</p>
+        <div class="resources"><a href="https://waymo.com/research/waymax/">Project</a> <a href="https://github.com/waymo-research/waymax">Code</a> <a href="publications.html#paper-2310.08710">Full citation</a></div>
       </article>
       <article class="paper">
         <h3><a href="https://openreview.net/forum?id=lNAyUngGFK">Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models</a></h3>
@@ -68,13 +82,6 @@
         <p class="authors"><strong>John D. Co-Reyes*</strong>, Yingjie Miao*, George Tucker, Aleksandra Faust, Esteban Real</p>
         <p>A learned discriminator ranks pairs of candidate programs so that evolutionary search spends fewer evaluations on poor candidates.</p>
         <div class="resources"><a href="https://openreview.net/forum?id=hSSZKdk3Sg">Workshop version</a> <a href="publications.html#paper-2402.05821">Full citation</a></div>
-      </article>
-      <article class="paper">
-        <h3><a href="https://openreview.net/forum?id=0XXpJ4OtjW">Evolving Reinforcement Learning Algorithms</a></h3>
-        <p class="meta">ICLR 2021 · Oral · Evolving RL</p>
-        <p class="authors"><strong>John D. Co-Reyes</strong>, Yingjie Miao, Daiyi Peng, et al.</p>
-        <p>Searching over computational graphs rediscovers temporal-difference learning and produces new loss functions that generalize to unseen environments.</p>
-        <div class="resources"><a href="https://arxiv.org/abs/2101.03958">arXiv</a> <a href="https://sites.google.com/view/evolvingrl">Project</a> <a href="https://github.com/google/brain_autorl/tree/main/evolving_rl">Code</a> <a href="data/Evolving%20RL%20Poster%20ICLR.pdf">Poster</a> <a href="publications.html#paper-2101.03958">Full citation</a></div>
       </article>
       <p class="equal">* Equal contribution.</p>
     </section>
@@ -95,7 +102,14 @@
       </article>
     </section>
 
-    <section class="section" id="background" aria-labelledby="background-title">
+    <section class="section history" id="deepmind-work" aria-labelledby="deepmind-title">
+      <h2 id="deepmind-title">Research at Google DeepMind</h2>
+      <p><strong>AutoRL and Waymax (2021–2023).</strong> I led research on automatically discovering loss functions and <a href="https://proceedings.mlr.press/v188/miao22a.html">neural network architectures for reinforcement learning</a>. We also searched for <a href="https://arxiv.org/abs/2204.04292">algorithms that balance generalization and training stability</a>. In 2023, I helped Waymo and Google Brain build <a href="https://waymo.com/research/waymax/">Waymax</a> to study driving policies using recorded traffic scenarios.</p>
+      <p><strong>Self-training and revision (2023–2024).</strong> I co-led the self-improvement team in Pathways to AGI and co-developed <a href="https://openreview.net/forum?id=lNAyUngGFK">ReST-EM</a>. We trained models on their own math and coding solutions by checking which answers were correct. On Gemini Next, I used reinforcement learning to teach models to revise their answers, including repairing incorrect code.</p>
+      <p><strong>Gemini coding, reasoning, and thinking (2024–2025).</strong> I developed reinforcement learning methods for Gemini and scaled up synthetic training data for code generation. As a core contributor to Gemini Thinking, I worked on how models allocate computation to a problem and how to verify intermediate reasoning steps. I also worked on the thinking team for <a href="https://blog.google/products-and-platforms/products/gemini/gemini-3/">Gemini 3</a>.</p>
+    </section>
+
+    <section class="section history" id="background" aria-labelledby="background-title">
       <h2 id="background-title">Background</h2>
       <p>My <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-178.html">Berkeley dissertation</a> examined how reinforcement learning algorithms generalize. Before Berkeley, I studied computer science at Caltech and worked on computer vision with <a href="http://www.yisongyue.com/en">Yisong Yue</a> and <a href="https://www.ee.caltech.edu/people/perona">Pietro Perona</a>.</p>
       <p>At Berkeley, I taught <a href="https://cs182sp21.github.io/staff/">CS 182, Deep Neural Networks</a> and <a href="https://edge.edx.org/courses/course-v1:BerkeleyX+CS188+2018_SP/f57d184a147b4e739b74b01cb73f3caa/">CS 188, Introduction to Artificial Intelligence</a>, as a graduate student instructor. I also contributed figures to <a href="http://aima.cs.berkeley.edu/"><em>Artificial Intelligence: A Modern Approach</em></a>.</p>

@@ -53,7 +53,7 @@ a:hover { color: #092e6a; text-decoration-thickness: .12em; }
 .equal { font-size: .9rem; }
 .report { padding-block: .78rem; }
 .report .meta { margin-top: .18rem; }
-.section#background > p { max-width: 70ch; margin-top: .7rem; }
+.history > p { max-width: 70ch; margin-top: .7rem; }
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding-block: 1.05rem 1.6rem; border-top: 1px solid var(--line); font-size: .9rem; }
 .archive-intro { margin: 2.15rem 0 1.7rem; }
 .archive-intro p { margin-top: .5rem; }
