@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="John D. Co-Reyes is a Member of Technical Staff at Reflection AI researching recursive self-improvement, automated AI research, and reinforcement learning.">
-  <meta name="theme-color" content="#f5f7f2">
+  <meta name="theme-color" content="#ffffff">
   <title>John D. Co-Reyes</title>
   <link rel="icon" type="image/png" href="images/seal_icon.png">
-  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="stylesheet.css?v=2">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RBRHP82MS3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -19,122 +18,89 @@
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap mastinner">
-      <a class="brand" href="#top" aria-label="JD Co-Reyes home"><svg class="mark" aria-hidden="true" viewBox="0 0 34 34" width="31" height="31" fill="none" stroke="currentColor" stroke-width="1.55"><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(-47 17 17)"/><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(13 17 17)"/><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(73 17 17)"/></svg><span>JD Co-Reyes</span></a>
-      <nav class="primary" aria-label="Main navigation">
-        <a href="#top" aria-current="page">Overview</a>
-        <a href="publications.html">Publications</a>
-        <a href="#background">Background</a>
-      </nav>
-    </div>
+  <header class="shell header">
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="publications.html">Publications</a>
+      <a href="data/Academic_CV_John_Co_Reyes.pdf">CV (PDF)</a>
+    </nav>
   </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="name">
-      <div class="wrap hero-inner">
-        <div class="intro">
-          <h1 id="name">John D. Co-Reyes</h1>
-          <p class="role">Member of Technical Staff <span class="at">at</span> <a href="https://reflection.ai/">Reflection AI</a></p>
-          <p>I study recursive self-improvement and automated AI research. My work explores how reinforcement learning and synthetic data can improve reasoning in frontier language models.</p>
-          <p>Previously, I was a Research Scientist at <a href="https://deepmind.google/">Google DeepMind</a> (2021–2026). I earned my PhD at <a href="https://bair.berkeley.edu/">UC Berkeley</a>, advised by <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
-          <div class="social"><a href="https://scholar.google.com/citations?user=xBH73TYAAAAJ&amp;hl=en"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 8 10-5 10 5-10 5L2 8Z"/><path d="M5.5 10v5c4.4 3.4 8.6 3.4 13 0v-5M22 8v7"/></svg>Google Scholar</a>
-<a href="https://github.com/jcoreyes"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.27-1.23-1.6-1.23-1.6-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1.0 1.71 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.06 1.14a10.6 10.6 0 0 1 5.57 0c2.12-1.44 3.05-1.14 3.05-1.14.62 1.54.23 2.68.12 2.97.72.77 1.14 1.77 1.14 2.99 0 4.29-2.61 5.23-5.1 5.5.4.35.76 1.03.76 2.07v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub</a>
-<a href="https://www.linkedin.com/in/john-co-reyes-b3202366"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10v7M11.5 17v-7m0 3c0-4.6 5.4-4.2 5.4-.3V17"/><circle cx="7.5" cy="7.4" r=".7" fill="currentColor"/></svg>LinkedIn</a>
-<a href="mailto:jcoreyes@eecs.berkeley.edu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a></div>
-        </div>
-        <div class="portrait"><img src="images/profile.jpg" width="759" height="979" alt="John D. Co-Reyes"></div>
+  <main class="shell" id="main">
+    <section class="profile" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">John D. <span class="surname">Co-Reyes</span></h1>
+        <p class="role">Member of Technical Staff at <a href="https://reflection.ai/">Reflection AI</a></p>
+      </div>
+      <img class="portrait" src="images/profile.jpg" alt="John D. Co-Reyes" width="759" height="979">
+      <div class="bio">
+        <p>I study recursive self-improvement in frontier language models and how AI systems can automate research. At Reflection, I build synthetic training data and reinforcement learning environments for coding and software engineering.</p>
+        <p>I was a Research Scientist at <a href="https://deepmind.google/">Google DeepMind</a> from 2021 to 2026. I worked on reinforcement learning with verifiable rewards for coding and reasoning, and on the thinking team for <a href="https://blog.google/products-and-platforms/products/gemini/gemini-3/">Gemini 3</a>. I earned my PhD at <a href="https://bair.berkeley.edu/">UC Berkeley</a>, advised by <a href="https://people.eecs.berkeley.edu/~svlevine/">Sergey Levine</a>.</p>
+        <nav class="profiles" aria-label="Professional profiles">
+          <a href="https://scholar.google.com/citations?user=xBH73TYAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://github.com/jcoreyes">GitHub</a>
+          <a href="https://www.linkedin.com/in/john-co-reyes-b3202366">LinkedIn</a>
+        </nav>
       </div>
     </section>
-    <div class="wrap research-grid" id="research">
-      <section class="selected" aria-labelledby="selected-title">
-        <div class="section-head"><h2 id="selected-title">Selected research</h2></div>
-        <article class="paper-card">
-          <img class="paper-art" src="assets/score.webp" width="136" height="114" alt="" loading="lazy">
-          <div class="paper-copy">
-            <div class="meta"><span>SCoRe</span><i aria-hidden="true"></i>ICLR · 2025</div>
-            <h3><a href="https://openreview.net/forum?id=CjwERcAU7w">Training Language Models to Self-Correct via Reinforcement Learning</a></h3>
-            <p>SCoRe uses multi-turn reinforcement learning to teach a language model to find and correct mistakes in its own answers.</p>
-            <p class="byline">Aviral Kumar, Vincent Zhuang, Rishabh Agarwal, Yi Su, <strong>JD Co-Reyes</strong>, et al.</p>
-            <a class="card-link" href="publications.html#paper-2409.12917">Publication details</a>
-          </div>
-        </article>
-        <article class="paper-card">
-          <img class="paper-art" src="assets/rest.webp" width="136" height="114" alt="" loading="lazy">
-          <div class="paper-copy">
-            <div class="meta"><span>ReST-EM</span><i aria-hidden="true"></i>TMLR · 2024</div>
-            <h3><a href="https://openreview.net/forum?id=lNAyUngGFK">Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models</a></h3>
-            <p>ReST-EM trains a language model on its own solutions to math and coding problems, using an external checker to identify correct answers.</p>
-            <p class="byline">Avi Singh*, <strong>John D. Co-Reyes*</strong>, Rishabh Agarwal*, et al. <span>(*equal contribution)</span></p>
-            <a class="card-link" href="publications.html#paper-2312.06585">Publication details</a>
-          </div>
-        </article>
-        <article class="paper-card">
-          <img class="paper-art" src="assets/guided.webp" width="136" height="114" alt="" loading="lazy">
-          <div class="paper-copy">
-            <div class="meta"><span>Guided Evolution</span><i aria-hidden="true"></i>arXiv · 2024</div>
-            <h3><a href="https://arxiv.org/abs/2402.05821">Guided Evolution with Binary Discriminators for ML Program Search</a></h3>
-            <p>A learned discriminator compares pairs of candidate programs and guides evolutionary search toward more promising designs.</p>
-            <p class="byline"><strong>John D. Co-Reyes*</strong>, Yingjie Miao*, George Tucker, Aleksandra Faust, Esteban Real <span>(*equal contribution)</span></p>
-            <a class="card-link" href="publications.html#paper-2402.05821">Publication details</a>
-          </div>
-        </article>
-        <article class="paper-card">
-          <img class="paper-art" src="assets/erla.webp" width="136" height="114" alt="" loading="lazy">
-          <div class="paper-copy">
-            <div class="meta"><span>Evolving RL</span><i aria-hidden="true"></i>ICLR · Oral · 2021</div>
-            <h3><a href="https://openreview.net/forum?id=0XXpJ4OtjW">Evolving Reinforcement Learning Algorithms</a></h3>
-            <p>Searching over computational graphs rediscovers temporal-difference learning and yields new loss functions for reinforcement learning.</p>
-            <p class="byline"><strong>John D. Co-Reyes</strong>, Yingjie Miao, Daiyi Peng, et al.</p>
-            <a class="card-link" href="publications.html#paper-2101.03958">Publication details</a>
-          </div>
-        </article>
-        <a class="archive-link" href="publications.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12M3 6h1M3 12h1M3 18h1"/></svg>All publications</a>
-      </section>
-      <aside class="reports" aria-labelledby="reports-title">
-        <div class="section-head"><h2 id="reports-title">Collaborative reports</h2></div>
-        <div class="report-panel">
-          <article class="beam-card">
-            <div class="beam-cover" aria-hidden="true"><span>Beam</span></div>
-            <div class="report-copy"><div class="meta">Reflection Team · 2026</div>
-              <h3><a href="https://arxiv.org/abs/2611.26358">Beam Model Technical Report</a></h3>
-              <p>Reflection’s open-weight mixture-of-experts model for coding, reasoning, and tool use.</p>
-              <a class="card-link" href="https://reflection.ai/documents/beam-model-tech-report.pdf#page=137">Contributor credits</a>
-            </div>
-          </article>
-          <article class="small-report">
-            <div class="meta">Gemini Team, Google · 2025</div>
-            <h3><a href="https://arxiv.org/abs/2507.06261">Gemini 2.5</a></h3>
-            <a class="card-link" href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf#page=52">Contributor list</a>
-          </article>
-          <article class="small-report">
-            <div class="meta">Gemini Team, Google · 2024</div>
-            <h3><a href="https://arxiv.org/abs/2403.05530">Gemini 1.5</a></h3>
-            <a class="card-link" href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf#page=92">Core contributor list</a>
-          </article>
-        </div>
-      </aside>
-    </div>
-    <section class="background" id="background" aria-labelledby="background-title">
-      <div class="wrap">
-        <div class="section-head"><h2 id="background-title">Background</h2></div>
-        <div class="background-grid">
-          <div><h3>Experience &amp; education</h3>
-            <dl class="timeline">
-              <dt>Current</dt><dd><strong>Reflection AI</strong><span>Member of Technical Staff</span></dd>
-              <dt>2021–2026</dt><dd><strong>Google DeepMind</strong><span>Research Scientist</span></dd>
-              <dt>2021</dt><dd><strong>UC Berkeley</strong><span>PhD in Computer Science, advised by Sergey Levine</span><a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-178.html">Doctoral dissertation</a></dd>
-              <dt>2016</dt><dd><strong>Caltech</strong><span>BS in Computer Science. I worked with <a href="http://www.yisongyue.com/en">Yisong Yue</a> and <a href="https://www.ee.caltech.edu/people/perona">Pietro Perona</a> on computer vision.</span></dd>
-            </dl>
-            <a class="card-link" href="data/Academic_CV_John_Co_Reyes.pdf">Graduate-school CV (PDF)</a>
-          </div>
-          <div class="service"><h3>Teaching &amp; service</h3>
-            <p>As a graduate student instructor at Berkeley, I taught <a href="https://cs182sp21.github.io/staff/">CS 182, Designing, Visualizing and Understanding Deep Neural Networks</a> (spring 2021) and <a href="https://edge.edx.org/courses/course-v1:BerkeleyX+CS188+2018_SP/f57d184a147b4e739b74b01cb73f3caa/">CS 188, Introduction to Artificial Intelligence</a> (spring 2018).</p>
-            <p>I contributed figures to the third edition of <a href="http://aima.cs.berkeley.edu/"><em>Artificial Intelligence: A Modern Approach</em></a>.</p>
-          </div>
-        </div>
+
+    <section class="section" id="research" aria-labelledby="selected-title">
+      <div class="section-heading">
+        <h2 id="selected-title">Selected research</h2>
+        <a href="publications.html">All publications</a>
       </div>
+      <article class="paper">
+        <h3><a href="https://openreview.net/forum?id=CjwERcAU7w">Training Language Models to Self-Correct via Reinforcement Learning</a></h3>
+        <p class="meta">ICLR 2025 · SCoRe</p>
+        <p class="authors">Aviral Kumar, Vincent Zhuang, Rishabh Agarwal, Yi Su, <strong>JD Co-Reyes</strong>, et al.</p>
+        <p>SCoRe trains a language model to revisit an answer and correct its own mistakes over multiple turns.</p>
+        <div class="resources"><a href="https://arxiv.org/abs/2409.12917">arXiv</a> <a href="publications.html#paper-2409.12917">Full citation</a></div>
+      </article>
+      <article class="paper">
+        <h3><a href="https://openreview.net/forum?id=lNAyUngGFK">Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models</a></h3>
+        <p class="meta">TMLR 2024 · ReST-EM</p>
+        <p class="authors">Avi Singh*, <strong>John D. Co-Reyes*</strong>, Rishabh Agarwal*, et al.</p>
+        <p>A model generates solutions to math and coding problems, checks them, and learns from the ones that pass.</p>
+        <div class="resources"><a href="https://arxiv.org/abs/2312.06585">arXiv</a> <a href="publications.html#paper-2312.06585">Full citation</a></div>
+      </article>
+      <article class="paper">
+        <h3><a href="https://arxiv.org/abs/2402.05821">Guided Evolution with Binary Discriminators for ML Program Search</a></h3>
+        <p class="meta">arXiv 2024 · Guided Evolution</p>
+        <p class="authors"><strong>John D. Co-Reyes*</strong>, Yingjie Miao*, George Tucker, Aleksandra Faust, Esteban Real</p>
+        <p>A learned discriminator ranks pairs of candidate programs so that evolutionary search spends fewer evaluations on poor candidates.</p>
+        <div class="resources"><a href="https://openreview.net/forum?id=hSSZKdk3Sg">Workshop version</a> <a href="publications.html#paper-2402.05821">Full citation</a></div>
+      </article>
+      <article class="paper">
+        <h3><a href="https://openreview.net/forum?id=0XXpJ4OtjW">Evolving Reinforcement Learning Algorithms</a></h3>
+        <p class="meta">ICLR 2021 · Oral · Evolving RL</p>
+        <p class="authors"><strong>John D. Co-Reyes</strong>, Yingjie Miao, Daiyi Peng, et al.</p>
+        <p>Searching over computational graphs rediscovers temporal-difference learning and produces new loss functions that generalize to unseen environments.</p>
+        <div class="resources"><a href="https://arxiv.org/abs/2101.03958">arXiv</a> <a href="https://sites.google.com/view/evolvingrl">Project</a> <a href="https://github.com/google/brain_autorl/tree/main/evolving_rl">Code</a> <a href="data/Evolving%20RL%20Poster%20ICLR.pdf">Poster</a> <a href="publications.html#paper-2101.03958">Full citation</a></div>
+      </article>
+      <p class="equal">* Equal contribution.</p>
+    </section>
+
+    <section class="section" aria-labelledby="reports-title">
+      <h2 id="reports-title">Collaborative model reports</h2>
+      <article class="report">
+        <h3><a href="https://arxiv.org/abs/2611.26358">Beam Model Technical Report</a></h3>
+        <p class="meta">Reflection Team · 2026 · <a href="https://reflection.ai/documents/beam-model-tech-report.pdf#page=137">Contributor credits</a></p>
+      </article>
+      <article class="report">
+        <h3><a href="https://arxiv.org/abs/2507.06261">Gemini 2.5</a></h3>
+        <p class="meta">Gemini Team, Google · 2025 · <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf#page=52">Contributor credits</a></p>
+      </article>
+      <article class="report">
+        <h3><a href="https://arxiv.org/abs/2403.05530">Gemini 1.5</a></h3>
+        <p class="meta">Gemini Team, Google · 2024 · <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf#page=92">Core contributor list</a></p>
+      </article>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-title">
+      <h2 id="background-title">Background</h2>
+      <p>My <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2021/EECS-2021-178.html">Berkeley dissertation</a> examined how reinforcement learning algorithms generalize. Before Berkeley, I studied computer science at Caltech and worked on computer vision with <a href="http://www.yisongyue.com/en">Yisong Yue</a> and <a href="https://www.ee.caltech.edu/people/perona">Pietro Perona</a>.</p>
+      <p>At Berkeley, I taught <a href="https://cs182sp21.github.io/staff/">CS 182, Deep Neural Networks</a> and <a href="https://edge.edx.org/courses/course-v1:BerkeleyX+CS188+2018_SP/f57d184a147b4e739b74b01cb73f3caa/">CS 188, Introduction to Artificial Intelligence</a>, as a graduate student instructor. I also contributed figures to <a href="http://aima.cs.berkeley.edu/"><em>Artificial Intelligence: A Modern Approach</em></a>.</p>
     </section>
   </main>
-  <footer class="wrap footer"><span>John D. Co-Reyes</span><a href="#top">Back to top</a></footer>
+  <footer class="shell footer"><a href="index.html">John D. Co-Reyes</a><a href="#top">Back to top</a></footer>
 </body>
 </html>
