@@ -10,6 +10,6 @@ python scripts/update_profile.py --check
 python scripts/update_profile.py --linkedin
 ```
 
-The first command exports the public PDF and updates the marked role and biography in the static homepage. Open the PDF after exporting to check page breaks. The second command compares the homepage text and links with the Word file. The last command prints the headline, About text, and experience entries to review in the LinkedIn editor.
+The first command exports the public PDF, updates the marked role and biography in the static homepage, and refreshes the [LinkedIn profile text](data/LinkedIn_Profile.txt). Open the PDF after exporting to check page breaks. The second command compares the generated text with the Word file. The last command prints the headline, About text, and experience entries to review in the LinkedIn editor.
 
 When changing jobs, also review the short career paragraph and DeepMind history in `index.html`. For a new paper, add its verified citation to `publications.html` and choose whether to feature it on the homepage or in the CV. Commit the Word file, PDF, and website edits together. LinkedIn changes take effect when saved on LinkedIn.

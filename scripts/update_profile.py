@@ -14,6 +14,7 @@ from docx.text.hyperlink import Hyperlink
 ROOT = Path(__file__).resolve().parents[1]
 CV = ROOT / "data" / "Academic_CV_John_Co_Reyes.docx"
 HOME = ROOT / "index.html"
+LINKEDIN = ROOT / "data" / "LinkedIn_Profile.txt"
 
 
 def section(paragraphs, title):
@@ -59,15 +60,16 @@ def main():
     bio = section(paragraphs, "RESEARCH PROFILE")
     experience = section(paragraphs, "RESEARCH EXPERIENCE")
 
+    headline = next(p.text for p in paragraphs if p.style.name == "CV Subtitle")
+    fields = ["HEADLINE", " ".join(headline.split()), "", "ABOUT",
+              "\n\n".join(p.text for p in bio), "", "EXPERIENCE"]
+    for p in experience:
+        if p.style.name == "CV Role":
+            fields.append("")
+        fields.append(p.text.replace("  ", " "))
+    linkedin = "\n".join(fields) + "\n"
     if args.linkedin:
-        headline = next(p.text for p in paragraphs if p.style.name == "CV Subtitle")
-        print("HEADLINE", " ".join(headline.split()), "", "ABOUT", sep="\n")
-        print("\n\n".join(p.text for p in bio))
-        print("\nEXPERIENCE")
-        for p in experience:
-            if p.style.name == "CV Role":
-                print()
-            print(p.text.replace("  ", " "))
+        print(linkedin, end="")
         return
 
     job = experience[0]
@@ -85,7 +87,9 @@ def main():
     if args.check:
         if source != updated:
             raise SystemExit("The homepage differs from the Word CV. Run scripts/update_profile.py.")
-        print("The homepage role and research profile match the Word CV.")
+        if not LINKEDIN.exists() or LINKEDIN.read_text(encoding="utf-8") != linkedin:
+            raise SystemExit("The LinkedIn copy differs from the Word CV. Run scripts/update_profile.py.")
+        print("The homepage role, research profile, and LinkedIn copy match the Word CV.")
         return
 
     with tempfile.TemporaryDirectory() as folder:
@@ -98,6 +102,7 @@ def main():
         shutil.copyfile(rendered, CV.with_suffix(".pdf"))
     if updated != source:
         HOME.write_text(updated, encoding="utf-8")
+    LINKEDIN.write_text(linkedin, encoding="utf-8")
 
 
 if __name__ == "__main__":
