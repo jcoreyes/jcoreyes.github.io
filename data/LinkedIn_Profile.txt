@@ -1,0 +1,24 @@
+HEADLINE
+Member of Technical Staff at Reflection AI | Reinforcement Learning & Frontier Language Models
+
+ABOUT
+I study reinforcement learning (RL) as a general framework for building the ingredients of intelligence. My research spans automatic environment design, unsupervised objective functions, and the search for efficient learning algorithms and neural network architectures. I’m interested in whether we can use meta-learning to discover each of these components from experience.
+
+At Google DeepMind, I helped discover new RL loss functions and trained language models to improve their reasoning by revising their own solutions to coding and math problems. At Reflection AI, I automate the generation of synthetic training data and environments. My goal is to build agents that can master any domain, including AI research itself. In the long run, I believe recursive self-improvement could accelerate scientific discovery across fields.
+
+EXPERIENCE
+
+Reflection AI · Member of Technical Staff | Mar 2026 – present
+Midtraining. Built synthetic data pipelines for language model midtraining.
+RL environments. Developed pipelines that generate training environments for coding, software engineering, and self-improvement.
+Beam. Contributed to the Beam model release and its technical report.
+
+Google DeepMind · Research Scientist | Aug 2021 – Mar 2026
+Gemini coding and reasoning (2024–2025). Led early experiments using code execution as a verifiable reward for Gemini. Results on competitive programming helped drive adoption. Scaled training with synthetic coding data.
+Gemini Thinking (2024–2025). Worked on Gemini 2.5 and Gemini 3 Thinking, including adaptive computation, reinforcement learning stability, and verification of intermediate reasoning.
+Pathways to AGI and Gemini Next (2023–2024). Co-led the self-improvement team in Pathways to AGI and co-developed ReST-EM. Trained models to revise answers and evaluated code repair on HumanEval.
+AutoRL (2021–2023). Led work on learning loss functions, searching for policy architectures, and finding algorithms that trade off generalization and training stability.
+Waymax (2023). Developed simulator dynamics and ran reinforcement learning experiments using recorded driving scenarios with Waymo and Google Brain.
+
+UC Berkeley / BAIR · Graduate Student Researcher | 2016 – 2021
+Research on generalizable deep RL, latent dynamics, hierarchical policies, exploration, and meta-learning. First-author and equal-contribution papers at ICLR, ICML, NeurIPS and CoRL.

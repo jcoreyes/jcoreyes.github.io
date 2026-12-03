@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Research papers, collaborative model reports, and project materials by John D. Co-Reyes.">
-  <meta name="theme-color" content="#f5f7f2">
+  <meta name="theme-color" content="#ffffff">
   <title>Publications · John D. Co-Reyes</title>
   <link rel="icon" type="image/png" href="images/seal_icon.png">
-  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="stylesheet.css?v=2">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RBRHP82MS3"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -19,26 +18,23 @@
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="wrap mastinner">
-      <a class="brand" href="index.html" aria-label="JD Co-Reyes home"><svg class="mark" aria-hidden="true" viewBox="0 0 34 34" width="31" height="31" fill="none" stroke="currentColor" stroke-width="1.55"><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(-47 17 17)"/><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(13 17 17)"/><ellipse cx="17" cy="17" rx="14" ry="6.7" transform="rotate(73 17 17)"/></svg><span>JD Co-Reyes</span></a>
-      <nav class="primary" aria-label="Main navigation">
-        <a href="index.html">Overview</a>
-        <a href="publications.html" aria-current="page">Publications</a>
-        <a href="index.html#background">Background</a>
+  <header class="shell header">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Overview</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="data/Academic_CV_John_Co_Reyes.pdf">CV (PDF)</a>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+    <div class="archive-intro">
+      <h1>Publications</h1>
+      <p>Research papers and collaborative model reports by <a href="index.html">John D. Co-Reyes</a>.</p>
+      <nav class="year-nav" aria-label="Jump to a year or to collaborative reports">
+        <a href="#year-2025">2025</a> <a href="#year-2024">2024</a> <a href="#year-2023">2023</a> <a href="#year-2022">2022</a> <a href="#year-2021">2021</a> <a href="#year-2019">2019</a> <a href="#year-2018">2018</a> <a href="#year-2017">2017</a>
+        <a href="#reports">Model reports</a>
       </nav>
     </div>
-  </header>
-  <main id="main">
-    <div class="archive-intro"><div class="wrap"><h1>Publications</h1>
-      <p>Research papers, project materials, and collaborative model reports.</p>
-    </div></div>
-    <div class="wrap archive-layout">
-      <nav class="index-nav" aria-label="Publication index"><h2>Research papers</h2>
-        <div class="year-nav"><a href="#year-2025">2025</a><a href="#year-2024">2024</a><a href="#year-2023">2023</a><a href="#year-2022">2022</a><a href="#year-2021">2021</a><a href="#year-2019">2019</a><a href="#year-2018">2018</a><a href="#year-2017">2017</a></div>
-        <a class="report-nav" href="#reports">Collaborative reports</a>
-      </nav>
-      <div class="archive-list">
+
       <section class="archive-year" aria-labelledby="year-2025">
         <h2 id="year-2025">2025</h2>
         <article class="archive-paper" id="paper-2409.12917">
@@ -125,7 +121,7 @@
           <div class="meta">MetaPG · arXiv</div>
           <h3><a href="https://arxiv.org/abs/2204.04292">Evolving Pareto-Optimal Actor-Critic Algorithms for Generalizability and Stability</a></h3>
           <p class="authors">Juan Jose Garau-Luis, Yingjie Miao, <strong>John D. Co-Reyes</strong>, Aaron Parisi, Jie Tan, Esteban Real, Aleksandra Faust</p>
-          <div class="resources"><a href="https://arxiv.org/abs/2204.04292">Paper</a></div>
+          <div class="resources"><a href="https://arxiv.org/abs/2204.04292">Paper</a> <a href="https://openreview.net/forum?id=S_WcT4TVkZ9">ICLR workshop version</a></div>
 
         </article>
         <article class="archive-paper" id="paper-2106.02229">
@@ -140,6 +136,12 @@
       </section>
       <section class="archive-year" aria-labelledby="year-2021">
         <h2 id="year-2021">2021</h2>
+        <article class="archive-paper" id="paper-online-model-based-meta-learning">
+          <div class="meta">ICLR · Learning to Learn workshop</div>
+          <h3><a href="https://openreview.net/pdf/23bca431fb86eff156e84550222960b7165091be.pdf">Accelerating Online Reinforcement Learning via Model-Based Meta-Learning</a></h3>
+          <p class="authors"><strong>John D. Co-Reyes</strong>, Sarah Feng, Glen Berseth, Jie Qiu, Sergey Levine</p>
+          <div class="resources"><a href="https://openreview.net/pdf/23bca431fb86eff156e84550222960b7165091be.pdf">Paper (PDF)</a></div>
+        </article>
         <article class="archive-paper" id="paper-2112.03899">
           <div class="meta">NeurIPS</div>
           <h3><a href="https://arxiv.org/abs/2112.03899">Information is Power: Intrinsic Control via Information Capture</a></h3>
@@ -247,9 +249,7 @@
           <div class="resources"><a href="https://arxiv.org/abs/2403.05530">Report</a><a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf#page=92">Contributor list</a></div>
         </article>
       </section>
-      </div>
-    </div>
   </main>
-  <footer class="wrap footer"><span>John D. Co-Reyes</span><a href="#top">Back to top</a></footer>
+  <footer class="shell footer"><a href="index.html">John D. Co-Reyes</a><a href="#top">Back to top</a></footer>
 </body>
 </html>
