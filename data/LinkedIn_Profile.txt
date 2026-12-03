@@ -2,9 +2,9 @@ HEADLINE
 Member of Technical Staff at Reflection AI | Reinforcement Learning & Frontier Language Models
 
 ABOUT
-I study how agents learn to act in unfamiliar environments and how language models learn to write and reason about code. My collaborators and I have designed unsupervised objective functions that let agents discover what they can control without an external reward. We’ve also used search to find new reinforcement learning algorithms and neural network architectures.
+I study reinforcement learning (RL) as a general framework for building the ingredients of intelligence. My research spans automatic environment design, unsupervised objective functions, and the search for efficient learning algorithms and neural network architectures. I’m interested in whether we can use meta-learning to discover each of these components from experience.
 
-At Reflection, I build synthetic training data and generate environments where frontier language models can write and test code. I’m interested in automatic curricula that use a model’s successes and mistakes to choose what it should practice next. I’d like to use AI to accelerate scientific discovery by helping researchers choose experiments that distinguish between competing hypotheses.
+At Google DeepMind, I helped discover new RL loss functions and trained language models to improve their reasoning by revising their own solutions to coding and math problems. At Reflection AI, I automate the generation of synthetic training data and environments. My goal is to build agents that can master any domain, including AI research itself. In the long run, I believe recursive self-improvement could accelerate scientific discovery across fields.
 
 EXPERIENCE
 
